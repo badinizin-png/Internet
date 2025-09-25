@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+* {
+    font-family: Helvetica, sans-serif;
+}
+
+#Cabeça{
+    margin: -7px;
+    padding: 3px;
+    background-color: green;
+    box-shadow: 2px 3px 2px 0px rgb(17, 90, 17);
+    color: white;
+    text-align: center;
+    border-radius: 15px;
+}
+
+p {
+    text-align: justify;
+    
+}
+
+a {
+    text-decoration: underline;
+    color: white;
+    padding: 5px;
+    width: 15px;
+    height: 15px;
+    transition: 0.5s;
+}
+
+a:hover {
+    background-color: yellow;
+    color: black;
+    text-decoration: underline;
+    border-radius: 15px;
+    height: 20px;
+}
+
+a:active {
+    background-color: yellow;
+    color: black;
+    text-decoration: underline;
+    border-radius: 15px;
+    height: 20px;
+}
+
+#Cabeça:hover {
+    color: yellow;
+}
+
+#Imagens {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Arpanet {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    width: 250px;
+    margin: 50px;
+}
+
+#Final {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 2px;
+    border-radius: 10px;
+    box-shadow: 2px 3px 2px 0px rgba(17, 90, 17);
+}
+
+
+
+
